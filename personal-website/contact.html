@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact information and form">
+    <title>Contact -Titus Kipngeno Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="childhood.html">Childhood</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills & Talents</a></li>
+            <li><a href="aspirations.html">Future Goals</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <h1>📧 Get In Touch</h1>
+            <p>I'd love to hear from you! Whether you have a question, opportunity, or just want to connect.</p>
+        </div>
+
+     
+
+        <h2 style="text-align: center; margin: 60px 0 30px; color: var(--primary-color);">Send Me a Message</h2>
+        
+        <div class="contact-form">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Titus " required>
+                    <span class="error-message" id="nameError">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="tituskipngeno@zetech.ac.ke" required>
+                    <span class="error-message" id="emailError">Please enter a valid email address</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+                    <span class="error-message" id="subjectError">Please enter a subject</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" name="category" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 1em;">
+                        <option value="general">General Inquiry</option>
+                        <option value="job">Job Opportunity</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="advice">Seeking Advice</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" placeholder="Your message here..." required></textarea>
+                    <span class="error-message" id="messageError">Please enter your message</span>
+                </div>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <div id="successMessage" style="display: none; margin-top: 20px; padding: 15px; background: #d4edda; color: #155724; border-radius: 5px; text-align: center;">
+                <strong>✓ Success!</strong> Thank you for your message! I'll get back to you as soon as possible.
+            </div>
+        </div>
+
+        <h2 style="text-align: center; margin: 60px 0 30px; color: var(--primary-color);">Contact Information</h2>
+        
+        <div class="content-grid">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3em; margin-bottom: 15px;">📧</div>
+                <h3>Email</h3>
+                <p><a href="mailto:" style="color: var(--secondary-color);">tituskipngeno@zetech.ac.ke</a></p>
+                <p style="font-size: 0.9em; color: #666;">Preferred method of contact</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3em; margin-bottom: 15px;">📱</div>
+                <h3>Phone</h3>
+                <p>+25419144062</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3em; margin-bottom: 15px;">📍</div>
+                <h3>Location</h3>
+                <p>Ruiru, Nairobi</p>
+                <p style="font-size: 0.9em; color: #666;">Open to remote opportunities</p>
+            </div>
+        </div>
+
+
+        <div class="navigation-buttons">
+            <a href="aspirations.html" class="nav-btn">← Future Goals</a>
+            <a href="index.html" class="nav-btn">Back to Home →</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Titus Kipngeno. All rights reserved. | Built with HTML, CSS, and JavaScript</p>
+        <p style="margin-top: 10px;">
+            <a href="#" style="color: white; margin: 0 10px;">Privacy Policy</a> | 
+            <a href="#" style="color: white; margin: 0 10px;">Terms of Use</a> | 
+            <a href="#" style="color: white; margin: 0 10px;">Sitemap</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
